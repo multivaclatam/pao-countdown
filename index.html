@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <title>Cuenta regresiva PAO — Servicio de Salud Metropolitano Occidente</title>
+  <meta
+    name="description"
+    content="Cuenta regresiva en tiempo real para el término del Programa Asistencial Obligatorio (PAO) del Servicio de Salud Metropolitano Occidente (12 de junio de 2027, hora de Chile)."
+  >
+  <meta property="og:title" content="Cuenta regresiva PAO — Servicio de Salud Metropolitano Occidente">
+  <meta
+    property="og:description"
+    content="Tiempo restante en meses, días, horas, minutos y segundos hasta el 12 de junio de 2027 (hora de Chile)."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3Cpath d='M32 20v12l8 5' fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main class="page" id="main-stage" data-state="counting">
+    <div class="stage">
+      <p class="eyebrow">Servicio de Salud Metropolitano Occidente</p>
+
+      <h1 class="statement" id="statement">
+        <span class="statement__line" id="lead-verb">Te quedan</span>
+
+        <time
+          id="countdown"
+          class="countdown"
+          role="timer"
+          aria-live="off"
+          datetime=""
+        >
+          <span class="unit unit--months">
+            <span class="unit__value" id="months">--</span>
+            <span class="unit__label" id="months-label">meses</span>
+          </span>
+          <span class="unit unit--days">
+            <span class="unit__value" id="days">--</span>
+            <span class="unit__label" id="days-label">días</span>
+          </span>
+          <span class="unit unit--hours">
+            <span class="unit__value" id="hours">--</span>
+            <span class="unit__label" id="hours-label">horas</span>
+          </span>
+          <span class="unit unit--minutes">
+            <span class="unit__value" id="minutes">--</span>
+            <span class="unit__label" id="minutes-label">minutos</span>
+          </span>
+          <span class="unit unit--seconds">
+            <span class="unit__value" id="seconds">--</span>
+            <span class="unit__label" id="seconds-label">segundos</span>
+          </span>
+        </time>
+
+        <span class="statement__line" id="trail-text">para finalizar el PAO</span>
+      </h1>
+
+      <p class="completed-sub" id="completed-sub" hidden>
+        Programa Asistencial Obligatorio completado · Servicio de Salud Metropolitano Occidente
+      </p>
+
+      <p class="error-note" id="error-note" hidden role="alert"></p>
+
+      <p class="visually-hidden" id="status-announcement" role="status" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <footer class="meta">
+    <p class="meta__target">
+      Meta: <time datetime="2027-06-12T00:00:00-04:00">12 de junio de 2027, 00:00 hrs</time> · Hora de Chile
+    </p>
+  </footer>
+</body>
+</html>
