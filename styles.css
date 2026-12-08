@@ -63,16 +63,6 @@
     animation: fade-in 520ms ease-out both;
   }
 
-  .eyebrow {
-    font-size: clamp(0.75rem, 0.68rem + 0.3vw, 0.9375rem);
-    font-weight: 400;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--fg-muted);
-    text-wrap: balance;
-    max-inline-size: 60ch;
-  }
-
   .statement {
     font-weight: 300;
     display: flex;

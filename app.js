@@ -15,7 +15,7 @@ function padValue(value) {
 
 function formatSummaryTitle(state) {
   if (state.completed) {
-    return '¡PAO Finalizado! · SSMOcc';
+    return '¡PAO Finalizado!';
   }
 
   const nonZeroSummary = UNITS.filter((unit) => state[unit] > 0)
@@ -24,7 +24,7 @@ function formatSummaryTitle(state) {
     .join(', ');
 
   if (!nonZeroSummary) {
-    return 'Cuenta regresiva PAO · SSMOcc';
+    return 'Cuenta regresiva PAO';
   }
 
   return `${state.leadVerb} ${nonZeroSummary} · Cuenta regresiva PAO`;
